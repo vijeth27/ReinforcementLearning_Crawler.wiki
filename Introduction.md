@@ -7,4 +7,5 @@ The robot implements a Q-Learning Algorithm in an arduino micro-controller setup
 
 More information may be found in the [report](https://bighome.iitb.ac.in/index.php/s/WGDpdhgb2TFOGbz) as attached.
 
-The video of its functioning can be found at this link.
+The video of its functioning can be found at this link https://www.youtube.com/watch?v=CHI44jXOJN4
+.
